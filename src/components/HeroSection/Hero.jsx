@@ -1,6 +1,7 @@
 import './hero.css'
 import { GoArrowRight, GoArrowUpRight } from 'react-icons/go'
 import { AWARD, LINKS } from '../../data/portfolio'
+import heroImg from '../../assets/images/hero.jpeg'
 
 const NAME = ['Lawanson', 'Marvellous', 'Iyanuoluwa']
 
@@ -23,7 +24,9 @@ const Hero = () => {
 
       <div className="mx-auto flex max-w-[1000px] flex-col items-center text-center">
         <div className="photo-wrap">
-          <div className="ph photo" role="img" aria-label="Photo placeholder">Her photo goes here</div>
+          <div className="ph photo" role="img" aria-label="Photo placeholder">
+            <img src={heroImg} alt="" />
+          </div>
 
           <div className="sticker" role="img" aria-label={AWARD}>
             <svg className="sticker-ring" viewBox="0 0 200 200" aria-hidden="true">

@@ -10,7 +10,7 @@ const Tools = () => {
           {TOOLS.map((tool) => (
             <span key={tool} className="tool">{tool}</span>
           ))}
-          <span className="tool tool-empty">Her design tools go here</span>
+          {/* <span className="tool tool-empty">Her design tools go here</span> */}
         </div>
       </div>
     </section>

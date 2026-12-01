@@ -6,7 +6,7 @@ import convocationPrint from '../assets/images/convocation-print-package.jpeg'
 // TODO: replace the '#' links once she sends them
 export const LINKS = {
   cv: '#',
-  linkedin: '#',
+  // linkedin: '#',
   email: 'lawansonmarvelous@gmail.com',
   phone: '07019095653',
   whatsapp: 'https://wa.me/2347019095653?text=Hi%20Lawanson%2C%20I%20saw%20your%20portfolio.',
@@ -94,7 +94,7 @@ export const FACTS = [
 ]
 
 // TODO: add her design tools (Canva, Photoshop, CorelDRAW...) once she confirms them
-export const TOOLS = ['Microsoft Word', 'Microsoft Excel']
+export const TOOLS = ['Microsoft Word', 'Microsoft Excel', 'PhotoShop']
 
 // TODO: replace with real client feedback when she has it
 export const TESTIMONIALS = [

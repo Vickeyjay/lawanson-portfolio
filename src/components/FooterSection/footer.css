@@ -35,7 +35,7 @@
     background-clip: text;
     color: transparent;
     font-family: var(--font-display);
-    font-size: clamp(4.5rem, 21vw, 19rem);
+    font-size: clamp(4.5rem, 19vw, 16rem);
     font-weight: 800;
     letter-spacing: -0.05em;
     line-height: 0.78;

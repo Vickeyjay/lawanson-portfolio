@@ -18,7 +18,7 @@ const Card = ({ project, index }) => {
         {project.img ? (
           <img className="card-img" src={project.img} alt={project.alt} loading="lazy" />
         ) : (
-          <div className="ph w-full" role="img" aria-label="Project image placeholder">Project image goes here</div>
+          <div className="ph w-full" role="img" aria-label="Project image placeholder"></div>
         )}
       </div>
 
@@ -34,12 +34,12 @@ const Card = ({ project, index }) => {
   )
 }
 
-const PLACEHOLDER = {
-  title: 'Your research project',
-  client: 'Add the project name or client',
-  type: 'Research',
-  text: 'Add a research project or report here: the question you asked, the method you used and what you found.',
-}
+// const PLACEHOLDER = {
+//   title: '',
+//   client: '',
+//   type: '',
+//   text: '',
+// }
 
 const Work = () => {
   const stackRef = useRef(null)
@@ -82,7 +82,7 @@ const Work = () => {
         <p className="section-sub">Design and branding work so far, with research projects to come.</p>
 
         <div ref={stackRef} className="pb-[6vh]">
-          {[...WORK, PLACEHOLDER].map((project, i) => (
+          {[...WORK, ].map((project, i) => (
             <Card key={project.title} project={project} index={i} />
           ))}
         </div>

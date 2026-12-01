@@ -7,7 +7,7 @@ import Work from './components/WorkSection/Work'
 import About from './components/AboutSection/About'
 import Services from './components/ServicesSection/Services'
 import Tools from './components/ToolsSection/Tools'
-import Testimonials from './components/TestimonialsSection/Testimonials'
+// import Testimonials from './components/TestimonialsSection/Testimonials'
 import Footer from './components/FooterSection/Footer'
 import Dock from './components/DockSection/Dock'
 
@@ -56,7 +56,7 @@ function App() {
       <About />
       <Services />
       <Tools />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <Footer />
       <Dock activeSection={navSection} />
     </>

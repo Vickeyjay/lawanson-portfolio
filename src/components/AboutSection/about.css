@@ -8,6 +8,10 @@
     font-size: 0.8rem;
 }
 
+.avatar > img {
+    border-radius: 100%;
+}
+
 .link-pill {
     display: flex;
     align-items: center;

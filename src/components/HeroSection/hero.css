@@ -78,7 +78,7 @@
     margin-bottom: 36px;
 }
 
-.photo {
+.photo > img{
     width: 190px;
     height: 236px;
     min-height: 0;
@@ -86,6 +86,12 @@
     transform: rotate(3deg);
     box-shadow: 0 16px 36px rgba(21, 20, 40, 0.14);
 }
+
+/* .photo > img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+} */
 
 .sticker {
     position: absolute;

@@ -1,13 +1,16 @@
 import './about.css'
 import { GoArrowUpRight } from 'react-icons/go'
 import { LINKS } from '../../data/portfolio'
+import profileImg from '../../assets/images/profile.jpeg'
 
 const About = () => {
   return (
     <section id="about" className="section pt-8">
       <div className="mx-auto max-w-[760px] px-6">
         <div className="mb-10 flex items-center gap-5">
-          <div className="ph avatar" role="img" aria-label="Photo placeholder">Photo</div>
+          <div className="ph avatar" role="img" aria-label="Photo placeholder">
+            <img src={profileImg} alt="Profile picture" />
+          </div>
           <div>
             <h2 className="font-display text-[1.8rem] leading-tight font-semibold tracking-tight">
               Lawanson Marvellous Iyanuoluwa
@@ -34,9 +37,9 @@ const About = () => {
           <a className="link-pill" href={`mailto:${LINKS.email}`}>
             Email <GoArrowUpRight />
           </a>
-          <a className="link-pill" href={LINKS.linkedin}>
+          {/* <a className="link-pill" href={LINKS.linkedin}>
             LinkedIn <GoArrowUpRight />
-          </a>
+          </a> */}
         </div>
       </div>
     </section>
